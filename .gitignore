@@ -1,0 +1,16 @@
+# PlatformIO
+.pio/
+# Editor
+.vscode/
+# Python
+__pycache__/
+*.pyc
+# Archivos que LinuxCNC genera al ejecutarse
+*.log
+linuxcnc.var
+linuxcnc.var.bak
+qtdragon.pref
+mdi_history.dat
+probe_results.txt
+probe_results.txt.parcial
+*_leveled.ngc
