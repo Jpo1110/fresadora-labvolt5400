@@ -59,7 +59,7 @@ Ver [INSTALACION.md](INSTALACION.md).
 
 ## Autores
 
-Juan Obando — Escuela Politécnica Nacional, Quito, Ecuador.
+Juan Obando
 
 ## Licencia
 
